@@ -1,0 +1,11 @@
+<h3>Componente Secundario</h3>
+
+<p>Elementos cargados: <strong>{{ totalItems() }}</strong></p>
+
+<ul>
+  @for (item of service.dataSignal(); track item.id) {
+    <li>{{ item.title }}</li>
+  } @empty {
+    <li>Cargando datos...</li>
+  }
+</ul>
